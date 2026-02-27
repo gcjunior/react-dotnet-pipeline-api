@@ -147,13 +147,13 @@ dotnet ef database update PreviousMigrationName	Roll back.
 
 ## Packages added
 
-dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 10.0.3. 
-dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 10.0.3. 
-dotnet add package Microsoft.EntityFrameworkCore --version 10.0.3. 
-dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 10.0.3.  
-dotnet add package Microsoft.EntityFrameworkCore.Tools --version 10.0.3. 
-dotnet add package AutoMapper --version 16.0.0. 
-dotnet add package Microsoft.AspNetCore.OpenApi --version 10.0.2. 
-dotnet add package Swashbuckle.AspNetCore --version 10.1.4. 
-dotnet add package AspNetCore.HealthChecks.SqlServer --version 9.0.0. 
-dotnet add package Microsoft.Data.SqlClient --version 6.1.1. 
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 10.0.3.  
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 10.0.3.  
+dotnet add package Microsoft.EntityFrameworkCore --version 10.0.3.  
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 10.0.3.   
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 10.0.3.  
+dotnet add package AutoMapper --version 16.0.0.  
+dotnet add package Microsoft.AspNetCore.OpenApi --version 10.0.2.  
+dotnet add package Swashbuckle.AspNetCore --version 10.1.4.  
+dotnet add package AspNetCore.HealthChecks.SqlServer --version 9.0.0.  
+dotnet add package Microsoft.Data.SqlClient --version 6.1.1.  
