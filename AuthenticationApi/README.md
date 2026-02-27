@@ -157,3 +157,7 @@ dotnet add package Microsoft.AspNetCore.OpenApi --version 10.0.2
 dotnet add package Swashbuckle.AspNetCore --version 10.1.4  
 dotnet add package AspNetCore.HealthChecks.SqlServer --version 9.0.0  
 dotnet add package Microsoft.Data.SqlClient --version 6.1.1  
+
+## Documentation API
+
+http://localhost:5113/swagger/index.html  
