@@ -134,26 +134,26 @@ curl -v -X PUT "http://localhost:5113/api/projectUsers/018dfb04-e753-42d4-8bfa-e
 
 ## Migration Steps
 
-dotnet add package Microsoft.EntityFrameworkCore
-dotnet add package Microsoft.EntityFrameworkCore.SqlServer
-dotnet add package Microsoft.EntityFrameworkCore.Tools
-dotnet tool install --global dotnet-ef
-dotnet ef migrations add InitialCreate add first migration
-dotnet ef migrations add AddLoginTable #run this command after having Models/Login.cs class added
-dotnet ef migrations add MigrationName	Create migration
-dotnet ef database update	Apply migration
-dotnet ef migrations remove	Remove last migration
-dotnet ef database update PreviousMigrationName	Roll back
+dotnet add package Microsoft.EntityFrameworkCore. 
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer. 
+dotnet add package Microsoft.EntityFrameworkCore.Tools. 
+dotnet tool install --global dotnet-ef. 
+dotnet ef migrations add InitialCreate add first migration. 
+dotnet ef migrations add AddLoginTable #run this command after having Models/Login.cs class added. 
+dotnet ef migrations add MigrationName	Create migration. 
+dotnet ef database update	Apply migration. 
+dotnet ef migrations remove	Remove last migration. 
+dotnet ef database update PreviousMigrationName	Roll back. 
 
 ## Packages added
 
-dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 10.0.3
-dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 10.0.3
-dotnet add package Microsoft.EntityFrameworkCore --version 10.0.3
-dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 10.0.3
-dotnet add package Microsoft.EntityFrameworkCore.Tools --version 10.0.3
-dotnet add package AutoMapper --version 16.0.0
-dotnet add package Microsoft.AspNetCore.OpenApi --version 10.0.2
-dotnet add package Swashbuckle.AspNetCore --version 10.1.4
-dotnet add package AspNetCore.HealthChecks.SqlServer --version 9.0.0
-dotnet add package Microsoft.Data.SqlClient --version 6.1.1
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 10.0.3. 
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 10.0.3. 
+dotnet add package Microsoft.EntityFrameworkCore --version 10.0.3. 
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 10.0.3.  
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 10.0.3. 
+dotnet add package AutoMapper --version 16.0.0. 
+dotnet add package Microsoft.AspNetCore.OpenApi --version 10.0.2. 
+dotnet add package Swashbuckle.AspNetCore --version 10.1.4. 
+dotnet add package AspNetCore.HealthChecks.SqlServer --version 9.0.0. 
+dotnet add package Microsoft.Data.SqlClient --version 6.1.1. 
