@@ -1,0 +1,80 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/react-arcgis-map/node_modules
+/react-arcgis-map/.pnp
+/react-arcgis-map/.pnp.js
+
+# testing
+/react-arcgis-map/coverage
+
+# production
+/react-arcgis-map/build
+
+# misc
+/react-arcgis-map/.DS_Store
+/react-arcgis-map/.env.local
+/react-arcgis-map/.env.development.local
+/react-arcgis-map/.env.test.local
+/react-arcgis-map/.env.production.local
+
+/react-arcgis-map/npm-debug.log*
+/react-arcgis-map/yarn-debug.log*
+/react-arcgis-map/yarn-error.log*
+
+# User-specific files
+/AuthenticationApi/*.suo
+/AuthenticationApi/*.user
+/AuthenticationApi/*.usercode
+/AuthenticationApi/*.xrefmap
+
+# Build results
+/AuthenticationApi/[Dd]ebug/
+/AuthenticationApi/[Rr]elease/
+/AuthenticationApi/[Bb]in/
+/AuthenticationApi/[Oo]bj/
+/AuthenticationApi/*.log
+/AuthenticationApi/*.pfx
+/AuthenticationApi/*.publishsettings
+/AuthenticationApi/*.opendb
+# The following will ignore all build-related output from the dotnet CLI
+# (e.g. from dotnet run, dotnet test, dotnet build)
+/AuthenticationApi/**/*.[Oo]bj/
+/AuthenticationApi/**/*.[Bb]in/
+
+# Packages and libraries
+/AuthenticationApi/[Pp]ackages/
+# Omit version numbers in packages directories
+/AuthenticationApi/!**/.gitkeep
+# NuGet v3's project.json files produces more ignorable files
+/AuthenticationApi/*.nuget.props
+/AuthenticationApi/*.nuget.targets
+
+# Visual Studio files
+/AuthenticationApi/.vs/
+/AuthenticationApi/*.dbmdl
+/AuthenticationApi/*.dbproj.schemaview
+/AuthenticationApi/*.jfm
+/AuthenticationApi/orleans.codegen.cs
+
+# Visual Studio Code files
+/AuthenticationApi/.vscode/
+# Comment the following line if you want to upload launch.json and settings.json
+/AuthenticationApi/!**/.vscode/*.json
+
+# Rider files
+/AuthenticationApi/.idea/
+# Comment the following line if you want to upload .idea/workspace.xml
+/AuthenticationApi/!**/.idea/workspace.xml
+
+# Project management files
+/AuthenticationApi/Project_Readme.html
+/AuthenticationApi/_UpgradeReport_Files/
+/AuthenticationApi/Backup*/
+/AuthenticationApi/UpgradeLog*.XML
+/AuthenticationApi/UpgradeLog*.htm
+
+# Misc
+/AuthenticationApi/[Tt]emp/
+/AuthenticationApi/.env
+/AuthenticationApi/appsettings.Development.json
