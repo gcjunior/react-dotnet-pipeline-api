@@ -1,3 +1,7 @@
+## First step
+### Create docker SQL Server image with following command:
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=YourStrong@Pass1" -p 1433:1433 -d mcr.microsoft.com/azure-sql-edge
+
 ## CURL Steps
 
 # Store jwt token in a variable

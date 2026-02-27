@@ -25,24 +25,19 @@ docs for more detail on building and pushing.
 
 ## Steps:
 
-# it will watch all changes in the folder defined in docker-compose.yml
+### it will watch all changes in the folder defined in docker-compose.yml
 docker compose watch
 
-# this command will create a new sql server docker image on your macbook so you can connect using localhost
+### this command will create a new sql server docker image on your macbook so you can connect using localhost
 docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=YourStrong@Pass1" -p 1433:1433 -d mcr.microsoft.com/azure-sql-edge
 
-# these packages are required to create migration on .net core
-dotnet add package Microsoft.EntityFrameworkCore.SqlServer
-dotnet add package Microsoft.EntityFrameworkCore.Design
-
-# run sql command into docker sql server
+### run sql command into docker sql server
 first docker ps to get the docker server image id
 docker exec -it docker_image_id bash #this command will log you to the shell as a standard user
 docker exec -it -u root docker_image_id bash #this command will log you as a root
 
-
-# below command will run sql script inside your sql server docker image or local mssql server
+### below command will run sql script inside your sql server docker image or local mssql server
 sqlcmd -S localhost,1433 -U sa -P 'YourStrong@Pass1' -C -Q "SELECT name FROM sys.databases" 
 
-# insert values to login table
+### insert values to login table
 sqlcmd -S localhost,1433 -U sa -P 'YourStrong@Pass1' -C -Q "USE apidatabase;INSERT INTO logins(email, password) values('gerson', '123')"
